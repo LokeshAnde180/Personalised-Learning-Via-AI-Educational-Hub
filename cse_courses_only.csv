@@ -1,0 +1,8 @@
+course_id,course_title,url,is_paid,price,num_subscribers,num_reviews,num_lectures,level,content_duration,published_timestamp,subject
+ethical-hacking,Ethical Hacking & Penetration Testing,https://www.udemy.com/ethical-hacking/,False,0,18500,4200,95,Advanced,45h,2026-01-15T00:00:00Z,CSE
+cyber-security,Cybersecurity Fundamentals,https://www.udemy.com/cybersecurity-fundamentals/,False,0,12200,3100,72,Beginner,30h,2026-01-15T00:00:00Z,CSE
+pen-testing,Penetration Testing with Kali Linux,https://www.udemy.com/penetration-testing-kali/,False,0,9800,2600,85,Advanced,40h,2026-01-15T00:00:00Z,CSE
+network-security,Network Security & Firewall Management,https://www.udemy.com/network-security/,False,0,7600,1900,60,Intermediate,25h,2026-01-15T00:00:00Z,CSE
+web-security,Web Application Security & OWASP,https://www.udemy.com/web-app-security/,False,0,8900,2200,55,Intermediate,22h,2026-01-15T00:00:00Z,CSE
+malware-analysis,Malware Analysis & Reverse Engineering,https://www.udemy.com/malware-analysis/,False,0,5400,1400,48,Advanced,20h,2026-01-15T00:00:00Z,CSE
+bug-bounty,Bug Bounty Hunting & Ethical Hacking,https://www.udemy.com/bug-bounty/,False,0,11200,2800,65,Professional,28h,2026-01-15T00:00:00Z,CSE

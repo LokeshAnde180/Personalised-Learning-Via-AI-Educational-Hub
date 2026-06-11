@@ -1,0 +1,9 @@
+course_id,course_title,url,is_paid,price,num_subscribers,num_reviews,num_lectures,level,content_duration,published_timestamp,subject
+thermodynamics-pro,Engineering Thermodynamics & Heat Transfer,https://www.udemy.com/thermodynamics-heat-transfer/,False,0,12400,3100,70,Intermediate,32h,2026-01-15T00:00:00Z,Mechanical
+cad-cam-solidworks,CAD/CAM with SolidWorks & CNC,https://www.udemy.com/cad-cam-solidworks-cnc/,False,0,16800,4200,85,Beginner,40h,2026-01-15T00:00:00Z,Mechanical
+machine-design,Machine Design & Strength of Materials,https://www.udemy.com/machine-design-strength/,False,0,10200,2600,65,Intermediate,28h,2026-01-15T00:00:00Z,Mechanical
+manufacturing-science,Manufacturing Science & Metal Cutting,https://www.udemy.com/manufacturing-science/,False,0,8900,2200,58,Intermediate,26h,2026-01-15T00:00:00Z,Mechanical
+fluid-mechanics,Fluid Mechanics & Hydraulic Machines,https://www.udemy.com/fluid-mechanics-hydraulic/,False,0,11500,2900,72,Beginner,34h,2026-01-15T00:00:00Z,Mechanical
+automotive-engineering,Automotive Engineering & Vehicle Dynamics,https://www.udemy.com/automotive-engineering/,False,0,7600,1900,52,Advanced,24h,2026-01-15T00:00:00Z,Mechanical
+refrigeration-ac,Refrigeration & Air Conditioning Systems,https://www.udemy.com/refrigeration-ac-systems/,False,0,6400,1600,48,Intermediate,22h,2026-01-15T00:00:00Z,Mechanical
+finite-element-analysis,Finite Element Analysis with ANSYS,https://www.udemy.com/fea-ansys/,False,0,9800,2500,60,Advanced,28h,2026-01-15T00:00:00Z,Mechanical

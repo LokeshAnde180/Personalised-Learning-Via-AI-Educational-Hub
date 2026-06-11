@@ -1,0 +1,9 @@
+course_id,course_title,url,is_paid,price,num_subscribers,num_reviews,num_lectures,level,content_duration,published_timestamp,subject
+power-systems,Power System Analysis & Protection,https://www.udemy.com/power-system-analysis/,False,0,11200,2800,68,Intermediate,30h,2026-01-15T00:00:00Z,EEE
+control-systems,Control Systems Engineering & Design,https://www.udemy.com/control-systems-engineering/,False,0,9500,2400,62,Intermediate,26h,2026-01-15T00:00:00Z,EEE
+electrical-machines,Electrical Machines - DC & AC Motors,https://www.udemy.com/electrical-machines-dc-ac/,False,0,13800,3500,80,Beginner,36h,2026-01-15T00:00:00Z,EEE
+power-electronics,Power Electronics & Drives,https://www.udemy.com/power-electronics-drives/,False,0,8700,2100,55,Advanced,24h,2026-01-15T00:00:00Z,EEE
+renewable-energy,Solar & Wind Renewable Energy Systems,https://www.udemy.com/renewable-energy-systems/,False,0,15200,3800,72,Intermediate,32h,2026-01-15T00:00:00Z,EEE
+electrical-measurements,Electrical Measurements & Instrumentation,https://www.udemy.com/electrical-measurements/,False,0,6800,1700,48,Beginner,22h,2026-01-15T00:00:00Z,EEE
+switchgear-protection,Switchgear & Protection in Power Systems,https://www.udemy.com/switchgear-protection/,False,0,7200,1800,50,Advanced,22h,2026-01-15T00:00:00Z,EEE
+smart-grid,Smart Grid & Distribution Systems,https://www.udemy.com/smart-grid-distribution/,False,0,5900,1400,42,Advanced,18h,2026-01-15T00:00:00Z,EEE

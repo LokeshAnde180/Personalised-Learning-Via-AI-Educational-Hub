@@ -1,0 +1,4 @@
+course_id,course_title,url,is_paid,price,num_subscribers,num_reviews,num_lectures,level,content_duration,published_timestamp,subject
+embedded-systems-pro,Embedded Systems Design with ARM Cortex,https://www.udemy.com/embedded-systems-arm/,False,0,14200,3600,88,Intermediate,38h,2026-01-15T00:00:00Z,ECE
+digital-signal-processing,Digital Signal Processing with MATLAB,https://www.udemy.com/dsp-matlab/,False,0,11500,2900,65,Intermediate,28h,2026-01-15T00:00:00Z,ECE
+communication-engineering,Analog & Digital Communication Systems,https://www.udemy.com/communication-engineering/,False,0,10800,2700,70,Intermediate,30h,2026-01-15T00:00:00Z,ECE

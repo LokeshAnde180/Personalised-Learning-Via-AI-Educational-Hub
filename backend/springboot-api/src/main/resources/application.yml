@@ -1,0 +1,42 @@
+spring:
+  application:
+    name: edumorph-api
+  datasource:
+    url: jdbc:postgresql://localhost:5432/edumorph?stringtype=unspecified
+    username: postgres
+    password: 123456 # TODO: Change this to your local PostgreSQL password
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: false
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+        format_sql: true
+    open-in-view: false
+
+server:
+  port: 8080
+  servlet:
+    context-path: /api
+
+logging:
+  level:
+    org.springframework.web.servlet.DispatcherServlet: INFO
+    org.springframework.web.servlet.handler.HandlerMappingIntrospector: ERROR
+
+# JWT
+jwt:
+  secret: ${JWT_SECRET:EdumorphAI2026SecretKeyForJWTTokenGenerationMinimum32Chars}
+  expiration-ms: 86400000
+
+# AI Engine (Python FastAPI)
+ai:
+  engine:
+    base-url: http://localhost:8000
+
+# CSV import path (relative to backend/springboot-api or absolute)
+data:
+  csv:
+    path: ../../archive (2)/udemy_course_data.csv

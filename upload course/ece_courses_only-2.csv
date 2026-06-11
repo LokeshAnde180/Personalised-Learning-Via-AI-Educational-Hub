@@ -1,0 +1,5 @@
+course_id,course_title,url,is_paid,price,num_subscribers,num_reviews,num_lectures,level,content_duration,published_timestamp,subject
+antenna-propagation,Antenna Theory & Wave Propagation,https://www.udemy.com/antenna-wave-propagation/,False,0,6200,1500,52,Advanced,22h,2026-01-15T00:00:00Z,ECE
+microcontroller-8051,8051 Microcontroller Programming & Interfacing,https://www.udemy.com/8051-microcontroller/,False,0,8900,2200,58,Beginner,25h,2026-01-15T00:00:00Z,ECE
+rf-microwave,RF & Microwave Engineering Fundamentals,https://www.udemy.com/rf-microwave-engineering/,False,0,5400,1300,45,Advanced,20h,2026-01-15T00:00:00Z,ECE
+iot-embedded,IoT with Embedded Systems & Sensors,https://www.udemy.com/iot-embedded-sensors/,False,0,12800,3200,75,Intermediate,35h,2026-01-15T00:00:00Z,ECE

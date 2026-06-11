@@ -1,0 +1,50 @@
+course_id,course_title,url,is_paid,price,num_subscribers,num_reviews,num_lectures,level,content_duration,published_timestamp,subject
+java-pro,Java Programming Masterclass,https://www.udemy.com/java-programming-masterclass/,False,0,12500,3200,120,Professional,40h,2026-01-15T00:00:00Z,CSE
+python-bootcamp,Python for Data Science,https://www.udemy.com/python-for-data-science/,False,0,15200,4100,95,Beginner to Pro,35h,2026-01-15T00:00:00Z,CSE
+web-dev-full,Full Stack Web Development,https://www.udemy.com/full-stack-web-development/,False,0,18300,5500,150,Intermediate,50h,2026-01-15T00:00:00Z,CSE
+dsa-algo,Data Structures & Algorithms,https://www.udemy.com/dsa-algorithms/,False,0,9800,2400,180,Advanced,60h,2026-01-15T00:00:00Z,CSE
+os-internals,Operating Systems Internals,https://www.udemy.com/os-internals/,False,0,7200,1800,80,Intermediate,25h,2026-01-15T00:00:00Z,CSE
+dbms-sql,Database Management Systems & SQL,https://www.udemy.com/dbms-sql/,False,0,11400,2900,100,Beginner,30h,2026-01-15T00:00:00Z,CSE
+cn-security,Computer Networks & Security,https://www.udemy.com/computer-networks-security/,False,0,8900,2200,120,Advanced,40h,2026-01-15T00:00:00Z,CSE
+vlsi-design,VLSI Design & Circuit Simulation,https://www.udemy.com/vlsi-design/,False,0,5400,1400,90,Advanced,45h,2026-01-15T00:00:00Z,ECE
+embedded-sys,Embedded Systems with ARM Cortex,https://www.udemy.com/embedded-systems-arm/,False,0,6200,1600,75,Intermediate,30h,2026-01-15T00:00:00Z,ECE
+analog-electronics,Analog Electronics Fundamentals,https://www.udemy.com/analog-electronics/,False,0,4800,1200,60,Beginner,20h,2026-01-15T00:00:00Z,ECE
+dsp-processing,Digital Signal Processing,https://www.udemy.com/digital-signal-processing/,False,0,5100,1300,85,Advanced,35h,2026-01-15T00:00:00Z,ECE
+wireless-comm,Wireless Communications & 5G,https://www.udemy.com/wireless-5g/,False,0,7300,1900,70,Professional,25h,2026-01-15T00:00:00Z,ECE
+micro-controllers,Microcontrollers & Applications,https://www.udemy.com/microcontrollers/,False,0,5900,1500,72,Intermediate,28h,2026-01-15T00:00:00Z,ECE
+antenna-theory,Antenna Theory & Wave Propagation,https://www.udemy.com/antenna-theory/,False,0,4200,1100,64,Advanced,32h,2026-01-15T00:00:00Z,ECE
+power-systems,Electrical Power Systems Analysis,https://www.udemy.com/power-systems/,False,0,6800,1700,95,Professional,40h,2026-01-15T00:00:00Z,EEE
+control-systems,Control Systems Engineering,https://www.udemy.com/control-systems/,False,0,5600,1400,88,Advanced,35h,2026-01-15T00:00:00Z,EEE
+circuit-theory,Network Analysis & Synthesis,https://www.udemy.com/circuit-theory/,False,0,4900,1200,65,Beginner,25h,2026-01-15T00:00:00Z,EEE
+electric-drives,Electric Drives & Traction,https://www.udemy.com/electric-drives/,False,0,3800,950,75,Intermediate,30h,2026-01-15T00:00:00Z,EEE
+renewable-energy,Renewable Energy Systems,https://www.udemy.com/renewable-energy/,False,0,8200,2100,55,Professional,20h,2026-01-15T00:00:00Z,EEE
+power-electronics,Power Electronics Converters,https://www.udemy.com/power-electronics/,False,0,5300,1350,92,Advanced,38h,2026-01-15T00:00:00Z,EEE
+smart-grids,Smart Grids & Microgrids,https://www.udemy.com/smart-grids/,False,0,6100,1550,58,Intermediate,22h,2026-01-15T00:00:00Z,EEE
+struct-eng,Structural Engineering & Analysis,https://www.udemy.com/structural-engineering/,False,0,7400,1850,125,Professional,50h,2026-01-15T00:00:00Z,Civil
+autocad-civil,AutoCAD for Civil Engineers,https://www.udemy.com/autocad-civil/,False,0,9200,2300,50,Intermediate,20h,2026-01-15T00:00:00Z,Civil
+fluid-mech,Fluid Mechanics & Hydraulics,https://www.udemy.com/fluid-mechanics/,False,0,5800,1450,90,Beginner,30h,2026-01-15T00:00:00Z,Civil
+construction-mgmt,Construction Project Management,https://www.udemy.com/construction-mgmt/,False,0,6700,1680,100,Professional,40h,2026-01-15T00:00:00Z,Civil
+geotech-eng,Geotechnical Engineering,https://www.udemy.com/geotechnical-engineering/,False,0,4600,1150,85,Advanced,35h,2026-01-15T00:00:00Z,Civil
+transpo-eng,Transportation Engineering,https://www.udemy.com/transportation-engineering/,False,0,5200,1300,70,Intermediate,28h,2026-01-15T00:00:00Z,Civil
+env-eng,Environmental Engineering,https://www.udemy.com/environmental-engineering/,False,0,6300,1580,62,Beginner,25h,2026-01-15T00:00:00Z,Civil
+thermodynamics,Engineering Thermodynamics,https://www.udemy.com/thermodynamics/,False,0,7100,1780,88,Beginner,35h,2026-01-15T00:00:00Z,Mechanical
+robotics-auto,Robotics & Automation,https://www.udemy.com/robotics-automation/,False,0,10500,2650,100,Advanced,40h,2026-01-15T00:00:00Z,Mechanical
+catia-design,CATIA V5 Mechanical Design,https://www.udemy.com/catia-v5/,False,0,8300,2080,65,Intermediate,25h,2026-01-15T00:00:00Z,Mechanical
+fea-ansys,Finite Element Analysis (ANSYS),https://www.udemy.com/fea-ansys/,False,0,6900,1720,110,Advanced,45h,2026-01-15T00:00:00Z,Mechanical
+fluid-dynamics,Computational Fluid Dynamics,https://www.udemy.com/cfd/,False,0,7800,1950,130,Professional,50h,2026-01-15T00:00:00Z,Mechanical
+auto-eng,Automobile Engineering Fundamentals,https://www.udemy.com/automobile-engineering/,False,0,9600,2400,75,Intermediate,30h,2026-01-15T00:00:00Z,Mechanical
+material-science,Material Science & Metallurgy,https://www.udemy.com/material-science/,False,0,6400,1600,70,Beginner,28h,2026-01-15T00:00:00Z,Mechanical
+deep-learning,Deep Learning with TensorFlow,https://www.udemy.com/deep-learning-tensorflow/,False,0,14200,3800,90,Advanced,45h,2026-01-15T00:00:00Z,AIML
+nlp-mastery,Natural Language Processing (NLP),https://www.udemy.com/nlp-mastery/,False,0,11800,2950,75,Professional,30h,2026-01-15T00:00:00Z,AIML
+cv-basics,Computer Vision Fundamentals,https://www.udemy.com/computer-vision/,False,0,10300,2580,62,Intermediate,25h,2026-01-15T00:00:00Z,AIML
+gen-ai,Generative AI & LLMs,https://www.udemy.com/generative-ai-llms/,False,0,16700,4180,55,Professional,20h,2026-01-15T00:00:00Z,AIML
+rl-agents,Reinforcement Learning Agents,https://www.udemy.com/reinforcement-learning/,False,0,8900,2220,95,Advanced,40h,2026-01-15T00:00:00Z,AIML
+data-mining,Data Mining & Warehousing,https://www.udemy.com/data-mining/,False,0,9700,2420,88,Intermediate,35h,2026-01-15T00:00:00Z,AIML
+ai-ethics,Ethics in AI & Data Privacy,https://www.udemy.com/ai-ethics/,False,0,12100,3020,25,Beginner,10h,2026-01-15T00:00:00Z,AIML
+digital-marketing,Digital Marketing Strategy via AI,https://www.udemy.com/digital-marketing-ai/,False,0,13400,3350,60,Professional,20h,2026-01-15T00:00:00Z,Management
+bda-sales,Business Development & Sales,https://www.udemy.com/bda-sales/,False,0,10800,2700,45,Beginner,15h,2026-01-15T00:00:00Z,Management
+seo-mastery,SEO & Content Marketing,https://www.udemy.com/seo-content-marketing/,False,0,11900,2980,48,Intermediate,12h,2026-01-15T00:00:00Z,Management
+brand-mgmt,Brand Management & Communication,https://www.udemy.com/brand-management/,False,0,9200,2300,55,Intermediate,18h,2026-01-15T00:00:00Z,Management
+consumer-behavior,Consumer Behavior Analytics,https://www.udemy.com/consumer-behavior/,False,0,8700,2180,58,Advanced,22h,2026-01-15T00:00:00Z,Management
+entrepreneurship,Entrepreneurship 101,https://www.udemy.com/entrepreneurship-101/,False,0,15600,3900,70,Beginner,25h,2026-01-15T00:00:00Z,Management
+strategic-mgmt,Strategic Management & Leadership,https://www.udemy.com/strategic-management/,False,0,12300,3080,90,Professional,30h,2026-01-15T00:00:00Z,Management

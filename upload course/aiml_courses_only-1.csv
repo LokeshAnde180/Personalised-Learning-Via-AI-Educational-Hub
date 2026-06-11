@@ -1,0 +1,3 @@
+course_id,course_title,url,is_paid,price,num_subscribers,num_reviews,num_lectures,level,content_duration,published_timestamp,subject
+ml-fundamentals,Machine Learning Fundamentals,https://www.udemy.com/ml-fundamentals/,False,0,15600,3900,85,Intermediate,30h,2026-01-15T00:00:00Z,AIML
+pytorch-deep,PyTorch for Deep Learning,https://www.udemy.com/pytorch-deep-learning/,False,0,13200,3300,70,Advanced,35h,2026-01-15T00:00:00Z,AIML

@@ -1,0 +1,4 @@
+course_id,course_title,url,is_paid,price,num_subscribers,num_reviews,num_lectures,level,content_duration,published_timestamp,subject
+cyber-security,Cybersecurity Fundamentals,https://www.udemy.com/cybersecurity-fundamentals/,False,0,12200,3100,72,Beginner,30h,2026-01-15T00:00:00Z,CSE
+pen-testing,Penetration Testing with Kali Linux,https://www.udemy.com/penetration-testing-kali/,False,0,9800,2600,85,Advanced,40h,2026-01-15T00:00:00Z,CSE
+malware-analysis,Malware Analysis & Reverse Engineering,https://www.udemy.com/malware-analysis/,False,0,5400,1400,48,Advanced,20h,2026-01-15T00:00:00Z,CSE
